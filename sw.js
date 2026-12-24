@@ -1,12 +1,14 @@
 // TaxRight 2026 — Service Worker
 // Strategy: Cache-first for app shell, network-first for CDN assets
 
-const CACHE = 'taxright-v36';
+const CACHE = 'taxright-v37';
 const APP_SHELL = [
   '/taxright/',
   '/taxright/index.html',
   '/taxright/tax-engine.js',
   '/taxright/manifest.json',
+  '/taxright/privacy.html',
+  '/taxright/support.html',
   '/taxright/apple-touch-icon.png',
   '/taxright/icons/icon-512.png',
   '/taxright/icons/tr-icon.png',

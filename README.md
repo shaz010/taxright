@@ -52,6 +52,12 @@ External CDN resources:
 - [Chart.js](https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js) — waterfall and bracket charts
 - [Google Fonts — Inter](https://fonts.googleapis.com) — typography
 
+## iOS / iPadOS
+
+Native SwiftUI app: `ios/TaxRight/TaxRight.xcodeproj`. See `ios/APP_STORE_CHECKLIST.md`.
+
+Privacy: [privacy.html](privacy.html) · Support: [support.html](support.html)
+
 ## Tests
 
 ```

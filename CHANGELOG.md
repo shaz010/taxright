@@ -5,6 +5,19 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.2.0] — 2026-12-24
+
+### Added
+- Native SwiftUI iOS and iPadOS estimator in `ios/TaxRight/`
+- Shared 2026 Swift tax engine and `swift test` suite
+- `privacy.html` and `support.html` for App Store Connect URLs
+- Mac archive checklist in `ios/APP_STORE_CHECKLIST.md`
+
+### Fixed
+- Web progress strip no longer forces a 700px minimum width on phones
+
+---
+
 ## [1.1.0] — 2026-12-24
 
 ### Fixed
