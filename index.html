@@ -575,7 +575,7 @@ select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%
 .feature-pill span{color:var(--primary)}
 /* PROGRESS BAR HEADER */
 .progress-strip{background:var(--surface);border-bottom:1px solid var(--border);padding:0 24px;overflow-x:auto}
-.progress-steps{display:flex;max-width:1200px;margin:0 auto;min-width:700px}
+.progress-steps{display:flex;max-width:1200px;margin:0 auto;min-width:0;width:100%}
 .ps-step{flex:1;display:flex;flex-direction:column;align-items:center;padding:12px 8px;position:relative;cursor:pointer;transition:.2s}
 .ps-step::after{content:'';position:absolute;right:0;top:50%;width:1px;height:40%;background:var(--border);transform:translateY(-50%)}
 .ps-step:last-child::after{display:none}
@@ -684,6 +684,7 @@ select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%
             Start My <span class="ty">2026</span> Estimate →
           </button>
           <div style="font-size:.78rem;color:var(--tx4);margin-top:10px">Takes about 10–20 minutes · All 2026 IRS figures built in</div>
+          <div style="font-size:.78rem;margin-top:8px"><a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></div>
         </div>
       </div>
     </div>
@@ -1702,6 +1703,8 @@ select{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%
           <a href="https://www.irs.gov/filing/free-file-do-your-federal-taxes-for-free" target="_blank" style="color:var(--primary)">Free File Program</a> ·
           <a href="https://www.irs.gov/payments/direct-pay" target="_blank" style="color:var(--primary)">IRS Direct Pay</a> ·
           <a href="https://www.irs.gov/wheres-my-refund" target="_blank" style="color:var(--primary)">Where's My Refund?</a>
+          · <a href="privacy.html" style="color:var(--primary)">Privacy</a>
+          · <a href="support.html" style="color:var(--primary)">Support</a>
         </div>
       </div>
     </div>
