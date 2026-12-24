@@ -20,8 +20,9 @@ final class PrivacyLock: ObservableObject {
             errorMessage = "Face ID or passcode is not available on this device."
             return
         }
-        context.evaluatePolicy(.deviceOwnerAuthentication, localizedReason: "Unlock TaxRight to view your tax estimate.") { success, evalError in
+        context.evaluatePolicy(.deviceOwnerAuthentication, localizedReason: "Unlock TaxRight to view your tax estimate.") { [weak self] success, evalError in
             Task { @MainActor in
+                guard let self else { return }
                 self.isUnlocked = success
                 self.errorMessage = success ? nil : (evalError?.localizedDescription ?? "Authentication failed.")
             }
