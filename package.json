@@ -1,0 +1,9 @@
+{
+  "name": "taxright",
+  "private": true,
+  "description": "TaxRight 2026 federal tax estimator",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "check": "node --check tax-engine.js && node --check sw.js"
+  }
+}
