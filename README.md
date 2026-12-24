@@ -1,10 +1,12 @@
-# TaxRight 2024
+# TaxRight 2026
 
-> Free, beautiful, and brutally accurate US federal tax preparation — right in your browser.
+> Free US federal tax estimator for tax year 2026 — right in your browser.
 
 **Live app → [shaz010.github.io/taxright](https://shaz010.github.io/taxright)**
 
-No account. No paywall. No data leaves your device.
+No account. No paywall. Calculations stay on your device.
+
+TaxRight is an estimator only. It is not tax advice and does not e-file with the IRS.
 
 ---
 
@@ -18,45 +20,55 @@ TaxRight handles all three major taxpayer situations in a single, guided flow:
 | **Freelancer / 1099** | Schedule C, SE tax, QBI deduction, 1099-K wizard |
 | **Small business owner** | Full Schedule C, home office (simplified or actual), vehicle deduction |
 
-### All 2024 IRS figures — no shortcuts
+### 2026 IRS figures
 
 - Tax brackets for all 5 filing statuses
-- Standard deductions: $14,600 / $29,200 / $21,900
-- LTCG thresholds, EITC tables, CTC phase-outs, QBI income limits
-- SE tax base (92.35%), SS wage cap ($168,600), vehicle rate (67¢/mile)
+- Standard deductions: $16,100 / $32,200 / $24,150
+- LTCG thresholds, EITC amounts, CTC ($2,200), QBI income limits
+- SE tax base (92.35%), SS wage cap ($184,500), 2026 mileage rates (72.5¢ / 76¢)
 
-### Features you won't find elsewhere (free)
+### Features
 
 - **Audit risk score** — flags specific IRS triggers: high meal ratios, 100% vehicle use, Schedule C losses, large charitable deductions
-- **Live refund counter** — animates in real time as you type
-- **Standard vs. itemized gap** — shows exactly how much you'd gain by itemizing
-- **1099-K wizard** — classifies payment app income correctly
-- **Quarterly estimate planner** — exact 2025 due dates with safe-harbor amounts
-- **Session save / restore** — export your return as JSON, import it later
+- **Live estimate counter** — updates as you type
+- **Standard vs. itemized gap** — shows how much you'd gain by itemizing
+- **1099-K wizard** — classifies payment app income
+- **Quarterly estimate planner** — 2027 due dates with safe-harbor amounts
+- **Session save / restore** — export your estimate as JSON, import it later
 
 ---
 
 ## Tech
 
-Single-file HTML app — no build step, no dependencies, no backend.
+Browser app with a shared calculation engine. No backend.
 
 ```
-index.html   ← the entire app (HTML + CSS + JS, ~2,500 lines)
+index.html      ← UI
+tax-engine.js   ← 2026 tax math, import validation, XSS escaping
+sw.js           ← offline cache
 ```
 
-External CDN resources only:
+External CDN resources:
 - [Chart.js](https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js) — waterfall and bracket charts
 - [Google Fonts — Inter](https://fonts.googleapis.com) — typography
+
+## Tests
+
+```
+node --check tax-engine.js
+node --check sw.js
+node --test tests/*.test.js
+```
 
 ---
 
 ## Roadmap
 
 - [ ] State income tax module
-- [ ] PDF export of completed return summary  
+- [ ] PDF export of completed estimate summary
 - [ ] Accessibility audit (WCAG 2.1 AA)
 - [ ] Mobile layout refinements
-- [ ] Multi-year comparison (2023 vs 2024)
+- [ ] Multi-year comparison
 - [ ] Form 8829 (home office) print-ready output
 - [ ] CPA review request flow
 
@@ -66,15 +78,16 @@ External CDN resources only:
 
 PRs welcome. Before submitting:
 
-1. Verify any changed IRS figures against the official [IRS Publication 505](https://www.irs.gov/publications/p505) or relevant pub
+1. Verify any changed IRS figures against official IRS publications for tax year 2026
 2. Test the full 7-step flow for all three user types
 3. Check dark mode and print styles
+4. Run the Node test suite
 
 ---
 
 ## Disclaimer
 
-TaxRight is an educational tool, not licensed tax advice. Verify critical figures with a qualified tax professional or the IRS directly before filing.
+TaxRight is an educational estimator, not licensed tax advice, and it does not e-file with the IRS. Verify critical figures with a qualified tax professional or the IRS directly before filing.
 
 ---
 

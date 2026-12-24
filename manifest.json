@@ -1,7 +1,7 @@
 {
-  "name": "TaxRight 2024",
+  "name": "TaxRight 2026",
   "short_name": "TaxRight",
-  "description": "Free, beautiful US federal tax preparation — right in your browser. No account, no paywall, no data leaves your device.",
+  "description": "Free US federal tax estimator for tax year 2026. Runs in your browser. Not tax advice and does not e-file with the IRS.",
   "start_url": "/taxright/",
   "scope": "/taxright/",
   "display": "standalone",
@@ -26,9 +26,9 @@
   "screenshots": [],
   "shortcuts": [
     {
-      "name": "Start New Return",
-      "short_name": "New Return",
-      "description": "Begin a new 2024 tax return",
+      "name": "Start New Estimate",
+      "short_name": "New Estimate",
+      "description": "Begin a new 2026 tax estimate",
       "url": "/taxright/?new=1",
       "icons": [{ "src": "icons/tr-icon.png", "sizes": "192x192" }]
     }
